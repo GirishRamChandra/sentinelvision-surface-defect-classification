@@ -1,0 +1,53 @@
+# Python-generated files
+__pycache__/
+*.py[oc]
+build/
+dist/
+wheels/
+*.egg-info
+
+# Virtual environments
+.venv
+.venv-*/
+
+# Datasets, checkpoints and generated outputs
+/data/*
+!/data/.gitkeep
+/models/*
+!/models/.gitkeep
+/results/*
+!/results/.gitkeep
+/reports/generated/
+*.pt
+*.pth
+*.ckpt
+*.onnx
+*.safetensors
+*.h5
+*.keras
+
+# Environment, caches and local secrets
+venv/
+.cache/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.ipynb_checkpoints/
+.coverage
+htmlcov/
+.env
+.env.*
+!.env.example
+.streamlit/secrets.toml
+.aws/
+*.pem
+*.key
+
+# Kaggle credentials
+kaggle.json
+.kaggle/
+
+# Local notebook execution and publication checks
+/.jupyter/
+/.ipython/
+*.executed.ipynb
